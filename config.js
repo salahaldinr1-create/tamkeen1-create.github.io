@@ -1,10 +1,8 @@
-// الصق هنا إعدادات مشروع Firebase الخاصة بك (من Project settings ثم Your apps)
-// هذه المفاتيح عامة وليست سرية، والحماية الحقيقية في ملف firestore.rules
 window.FIREBASE_CONFIG = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  storageBucket: "PASTE_HERE",
-  messagingSenderId: "PASTE_HERE",
-  appId: "PASTE_HERE"
+  apiKey: "AIzaSyDv-bTDdLH1Emwfs-8ylhEgOj86n03nElM",
+  authDomain: "tamkeen-9b4f9.firebaseapp.com",
+  projectId: "tamkeen-9b4f9",
+  storageBucket: "tamkeen-9b4f9.firebasestorage.app",
+  messagingSenderId: "139744150441",
+  appId: "1:139744150441:web:8d4a4247c5d74975127ab8"
 };
